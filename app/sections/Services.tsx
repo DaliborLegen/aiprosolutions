@@ -189,6 +189,44 @@ export default function Services() {
               </Reveal>
             );
           })}
+
+          <Reveal index={services.length}>
+            <a
+              href="https://aiprocyber.si"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="AI PRO CYBER — kibernetska varnost, obišči aiprocyber.si"
+              className="group block relative overflow-hidden border-b border-line"
+            >
+              <span
+                aria-hidden
+                className="absolute left-0 top-0 bottom-0 w-px bg-accent origin-top scale-y-0 group-hover:scale-y-100 transition-transform duration-500"
+              />
+              <div className="relative grid grid-cols-12 gap-x-6 px-3 py-8 lg:py-12 items-center">
+                <div className="col-span-12 lg:col-span-3 flex items-baseline gap-3">
+                  <span className="mono text-[11px] text-accent tabular">[+]</span>
+                  <span className="mono text-[11px] text-text-3 group-hover:text-accent transition-colors">
+                    ./ai_pro_cyber
+                  </span>
+                </div>
+                <div className="col-span-12 lg:col-span-5 mt-4 lg:mt-0">
+                  <p className="mono-up text-[10px] text-text-4 mb-2">ločena znamka · kibernetska varnost</p>
+                  <h3 className="display text-[28px] lg:text-[40px] text-text leading-tight group-hover:text-accent transition-colors duration-300">
+                    AI PRO CYBER
+                  </h3>
+                  <p className="text-[14px] lg:text-[15px] text-text-2 leading-[1.65] mt-3 max-w-[520px]">
+                    Globinski penetracijski test z AI pogonom: nadzorovan, pisno avtoriziran
+                    simuliran napad in konkretne rešitve za mala in srednja podjetja.
+                  </p>
+                </div>
+                <div className="col-span-12 lg:col-span-4 mt-5 lg:mt-0 flex lg:justify-end">
+                  <span className="btn-ghost group-hover:border-accent group-hover:text-accent">
+                    aiprocyber.si <span aria-hidden>→</span>
+                  </span>
+                </div>
+              </div>
+            </a>
+          </Reveal>
         </div>
       </div>
     </section>
